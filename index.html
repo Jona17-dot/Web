@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JonaEditz</title>
+<link rel="stylesheet" href="styles.css">
+<script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+<script src="script.js" defer></script>
+</head>
+<body>
+
+<!-- NAVIGATION -->
+<nav>
+  <div class="logo-container">
+    <div class="logo-placeholder">
+      <img src="assets/logo.png" alt="Logo">
+    </div>
+    <h2 class="logo"><span class="white">Jona</span><span class="red">Editz</span></h2>
+  </div>
+  <div class="menu-btn" onclick="toggleMenu()">☰</div>
+  <ul id="menu">
+    <li onclick="showPage('home')">Home</li>
+    <li onclick="showPage('gallery')">Gallery</li>
+    <li onclick="showPage('services')">Services</li>
+    <li onclick="showPage('order')">Order</li>
+    <li onclick="showPage('contact')">Contact</li>
+  </ul>
+</nav>
+
+<!-- HOMEPAGE -->
+<section id="home" class="page active">
+  <div class="hero">
+    <h1>Hello!</h1>
+    <p>We create elegant and eye-catching graphic designs for your brand.</p>
+  </div>
+  <div class="card-container">
+    <div class="card" onclick="showPage('gallery')">
+      <img src="assets/gallery1.jpg" alt="Gallery Image">
+      <h3>Gallery</h3>
+      <p>Explore Elegant And Eye-catching Designs By JonaEditz</p>
+      <button>View Now</button>
+    </div>
+    <div class="card" onclick="showPage('services')">
+      <img src="assets/service1.jpg" alt="Service Image">
+      <h3>Services</h3>
+      <p>Discover all the services we provide to elevate your brand</p>
+      <button>See Services</button>
+    </div>
+    <div class="card" onclick="showPage('order')">
+      <img src="assets/order.jpg" alt="Order Image">
+      <h3>Order</h3>
+      <p>Place an order for your next design project with ease</p>
+      <button>Order Now</button>
+    </div>
+    <div class="card" onclick="showPage('contact')">
+      <img src="assets/contact.jpg" alt="Contact Image">
+      <h3>Contact</h3>
+      <p>Get in touch with us for inquiries or collaborations</p>
+      <button>Contact Us</button>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery" class="page">
+  <h1>Gallery</h1>
+  <div class="grid">
+    <div class="card"><img src="assets/gallery1.jpg" alt=""><p>Flyer Design</p></div>
+    <div class="card"><img src="assets/gallery2.jpg" alt=""><p>Poster Design</p></div>
+    <div class="card"><img src="assets/gallery3.jpg" alt=""><p>Logo Design</p></div>
+    <div class="card"><img src="assets/gallery4.jpg" alt=""><p>Banner Design</p></div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="page">
+  <h1>Services</h1>
+  <div class="grid">
+    <div class="card">Flyer Designs</div>
+    <div class="card">Magazine Pullouts</div>
+    <div class="card">Business Cards</div>
+    <div class="card">Banners</div>
+    <div class="card">Tickets</div>
+    <div class="card">Calendars</div>
+    <div class="card">Logos</div>
+    <div class="card">Digital Branding Management</div>
+    <div class="card">Poster Designs</div>
+    <div class="card">Motion Graphics</div>
+    <div class="card">Web Development</div>
+  </div>
+</section>
+
+<!-- ORDER -->
+<section id="order" class="page">
+  <h1>Place Your Order</h1>
+  <div id="formBox"></div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="page">
+  <h1>Contact</h1>
+  <div class="contact-item"><span class="contact-red">📧 Email:</span> jonaeditz17@gmail.com</div>
+  <div class="contact-item"><span class="contact-red">📞 Phone:</span> +256755380283</div>
+  <div class="contact-item"><span class="contact-red">💬 WhatsApp:</span> +256746733790</div>
+  <div class="contact-item"><span class="contact-red">🎵 TikTok:</span> tiktok.com/@jona_editz0</div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2026 JonaEditz. All rights reserved</p>
+</footer>
+
+</body>
+</html>
